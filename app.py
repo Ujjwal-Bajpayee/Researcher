@@ -52,8 +52,8 @@ def parse_markdown_table(md_table):
         return pd.DataFrame()
 
 def main():
-    st.title("Top Researchers/Papers Finder")
-    st.write("Enter your query and get a list of top researchers/papers.")
+    st.title("Top Researchers Finder")
+    st.write("Enter your query and get a list of top researchers.")
 
     default_columns = [
         "Name", "Affiliation", "Country",
@@ -89,3 +89,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
